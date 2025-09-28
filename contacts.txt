@@ -1,0 +1,6 @@
+Alice Smith,9987654321,alicejan@gmail.com
+Aswin T K,8606438121,aswint.k124@gmail.com
+David Brown,7778889999,david@example.com
+John Bab,9144567890,john12@example.com
+Reetha S R,8606452124,reetha@g.com
+Jon Mathue,6596003298,jonmathue14@gmail.com

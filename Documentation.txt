@@ -1,0 +1,113 @@
+ADDRESS BOOK
+
+Address book Project helps to store the 'Name' , 'Phone Number', and 'Email-ID' of individuals.
+
+
+There are 6 functionalities in this project
+1. Create Contact.
+
+	This function creates a new contact in the address book.
+	It ask the user for input like Name, phone number, and email id. The function validate each of the inputs whether the entry are standard or not.
+	after validation the Contact is saved to the address book.
+
+2. Search Contact.
+
+	This function Search for matching fields in the address book.
+	There are 3 options:
+	1) Search by Name: Here the user enter the name of the person he wants to search. if the name or matching string if found the output is produced.
+	2) Search by Phone: Here the user enter the Phone Number of the person he wants to search. if the phone number or matching string if found the output is produced.
+ 	3) Search by email: Here the user enter the email of the person he wants to search. if the email or matching string if found the output is produced.
+
+3. Edit Contact.
+
+	In this function user first search the contact he want to edit using 'Search Contact'.
+	If multiple matching results are there in the output the user will be given an option to select the contact he wants to edit.
+	after selecting the contact 3 options are given to select the field that want to be edited. 
+	1) Name: User can edit the name of selected contact.
+	2) Phone Number: User can edit the phone number of the selected contact.
+	3) email: User can edit the email of the selected contact.
+
+	The user entered inputs are validated according to corresponding standards. 
+	If the Validation is true then a conformation is asked from the user and the contact is successfully edited.
+
+4. Delete Contact.
+
+	In this function a contact is removed from the address book. 
+	The user can search the contact that is needed to be removed using 'Search Contact'.
+	If multiple matching results are there in the output the user will be given an option to select the contact he wants to delete.
+	After selecting a contact a conformation is asked from the user and the contact is deleted successfully.
+
+5. List Contact.
+	
+	This function List all the available contacts in the address book.
+	There are 3 criteria in which contact is listed.
+
+	1) Sort by name: Contact is listed according to the alphabetical order of name from a - z.
+	2) Sort by phone number: Contact is listed according to the phone number in ascending order.
+	3) Sort by email: Contact is listed according to the alphabetical order of email from a - z.
+
+	The user can select any of the 3 option and the contact are listed according to users selection.
+
+6. Save Contacts.
+
+	This Function save the contact from address book to 'contacts.txt' 
+
+7. Exit
+
+	This function exit the program successfully.
+	If some changes are made with the address book and the user did not save the changes this function will provide the following options.
+	1) Exit: Exit with out saving the changes
+	2) Save and exit: Save the changes and then exit
+	3) Discard: Back to menu.
+
+	action are done according to user's choice.
+
+
+
+
+INTERFACE:
+
+Address Book Menu:
+Create contact
+Search contact
+Edit contact
+Delete contact
+List all contacts
+Save Contacts
+Exit
+
+Enter your choice: 
+
+SAMPLE INPUT:
+
+5
+
+SAMPLE OUTPUT:
+
+
+╔══════╦═══════════════╦═══════════╦══════════════════════╗   
+║ SlNo   ║  Name             ║ Phone        ║        Email                ║   
+╠══════╬══════════════╬═══════════╬═══════════════════════╣   
+║ 1    ║ Alice Smith        ║ 0987654321   ║ alice@example.com            ║   
+║ 2    ║ Bob Johnson        ║ 1112223333   ║ bob@company.com              ║   
+║ 3    ║ Carol White        ║ 4445556666   ║ carol@company.com            ║   
+║ 4    ║ David Brown        ║ 7778889999   ║ david@example.com            ║   
+║ 5    ║ Eve Davis          ║ 6665554444   ║ eve@example.com              ║   
+║ 6    ║ Frank Miller       ║ 3334445555   ║ frank@example.com            ║   
+║ 7    ║ Grace Wilson       ║ 2223334444   ║ grace@example.com            ║   
+║ 8    ║ Hannah Clark       ║ 5556667777   ║ hannah@example.com           ║   
+║ 9    ║ Ian Lewis          ║ 8889990000   ║ ian@example.com              ║   
+║ 10   ║ John Bab           ║ 9144567890   ║ john12@example.com           ║   
+║ 11   ║ John Doe           ║ 1234567890   ║ john@example.com             ║   
+╚════╩════════════════╩═══════════╩═══════════════════════╝
+
+
+
+		
+	
+
+	
+ 
+
+
+ 
